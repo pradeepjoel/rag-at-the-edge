@@ -1,0 +1,1 @@
+Sample text documents are included. News Category Dataset v3 is not bundled; download separately, check its licence, and place the JSON Lines file in `data/news/`. Do not commit private or restricted data.\n
