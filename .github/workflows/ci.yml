@@ -1,0 +1,35 @@
+name: Verify the local pipeline
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --python 3.11
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync pytest -q
+      - run: uv run --no-sync rag-edge index
+      - run: uv run --no-sync rag-edge evaluate --modes lexical
+      - name: Build and start the Docker demo
+        run: docker compose up --build --wait --wait-timeout 90
+      - name: Check the demo's source citation
+        run: |
+          curl --fail --silent --show-error http://127.0.0.1:8765/api/ask \
+            -H 'Content-Type: application/json' --data '{"question":"What is virga?"}' \
+            | jq -e '.mode == "lexical" and .sources == ["nws:virga"]'
+      - name: Stop the Docker demo
+        if: always()
+        run: docker compose down
+  semantic:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --python 3.11 --extra semantic
+      - run: uv run --no-sync pytest -q
+        env:
+          RAG_EDGE_RUN_MODEL: "1"

@@ -1,0 +1,16 @@
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!src/
+!src/**
+!data/
+!data/snapshots/
+!data/README.md
+!data/snapshots/nws-glossary.json
+!data/snapshots/provenance.json
+!evaluation/
+!evaluation/questions.jsonl
+**/__pycache__/

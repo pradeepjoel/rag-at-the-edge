@@ -1,0 +1,89 @@
+[
+  {
+    "question": "What is a rain shadow?",
+    "requested_model": "llama3.2:3b",
+    "generation_status": "generated",
+    "answer": "An area of reduced precipitation on the lee side of a mountain barrier caused by warming of air and dissipation of cloudiness as air descends the barrier. [1]",
+    "sentences": [
+      {
+        "passage": 1,
+        "text": "An area of reduced precipitation on the lee side of a mountain barrier caused by warming of air and dissipation of cloudiness as air descends the barrier.",
+        "source": "nws:rain%20shadow",
+        "chunk_id": 2289,
+        "title": "Rain Shadow",
+        "url": "https://forecast.weather.gov/glossary.php?word=Rain%20Shadow",
+        "claim": "An area of reduced precipitation on the lee side of a mountain barrier caused by warming of air and dissipation of cloudiness as air descends the barrier.",
+        "evidence_id": "1.1"
+      }
+    ],
+    "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+    "mode": "hybrid",
+    "latency_ms": 4890.6620419584215,
+    "citations_resolve": true
+  },
+  {
+    "question": "What is virga?",
+    "requested_model": "llama3.2:3b",
+    "generation_status": "generated",
+    "answer": "Virga refers to streaks or wisps of precipitation falling from a cloud but evaporating before reaching the ground. [1]",
+    "sentences": [
+      {
+        "passage": 1,
+        "text": "Streaks or wisps of precipitation falling from a cloud but evaporating before reaching the ground.",
+        "source": "nws:virga",
+        "chunk_id": 3071,
+        "title": "Virga",
+        "url": "https://forecast.weather.gov/glossary.php?word=Virga",
+        "claim": "Virga refers to streaks or wisps of precipitation falling from a cloud but evaporating before reaching the ground.",
+        "evidence_id": "1.1"
+      }
+    ],
+    "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+    "mode": "hybrid",
+    "latency_ms": 1143.299125134945,
+    "citations_resolve": true
+  },
+  {
+    "question": "How do a sea breeze and a land breeze differ?",
+    "requested_model": "llama3.2:3b",
+    "generation_status": "generated",
+    "answer": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land. [2] A coastal breeze at night blowing from land to sea, caused by the difference in the rates of cooling of their respective surfaces. [1]",
+    "sentences": [
+      {
+        "passage": 2,
+        "text": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land.",
+        "source": "nws:sea%20breeze",
+        "chunk_id": 2466,
+        "title": "Sea Breeze",
+        "url": "https://forecast.weather.gov/glossary.php?word=Sea%20Breeze",
+        "claim": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land.",
+        "evidence_id": "2.1"
+      },
+      {
+        "passage": 1,
+        "text": "A coastal breeze at night blowing from land to sea, caused by the difference in the rates of cooling of their respective surfaces.",
+        "source": "nws:land%20breeze",
+        "chunk_id": 1533,
+        "title": "Land Breeze",
+        "url": "https://forecast.weather.gov/glossary.php?word=Land%20Breeze",
+        "claim": "A coastal breeze at night blowing from land to sea, caused by the difference in the rates of cooling of their respective surfaces.",
+        "evidence_id": "1.1"
+      }
+    ],
+    "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+    "mode": "hybrid",
+    "latency_ms": 1267.887583002448,
+    "citations_resolve": true
+  },
+  {
+    "question": "What is the dew point in Lyon right now?",
+    "requested_model": "llama3.2:3b",
+    "generation_status": "skipped_insufficient_evidence",
+    "answer": "This glossary contains definitions. It has no observations or forecasts for the requested time.",
+    "sentences": [],
+    "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+    "mode": "hybrid",
+    "latency_ms": 9.497332852333784,
+    "citations_resolve": null
+  }
+]

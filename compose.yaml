@@ -1,0 +1,12 @@
+name: rag-at-the-edge
+services:
+  field-index:
+    build: .
+    ports:
+      - "127.0.0.1:${FIELD_INDEX_PORT:-8765}:8765"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8765/health', timeout=2).close()"]
+      interval: 10s
+      timeout: 3s
+      start_period: 5s
+      retries: 5

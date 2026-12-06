@@ -1,0 +1,81 @@
+{
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "python": "3.11.14",
+    "sqlite": "3.54.1",
+    "packages": {
+      "rag-at-the-edge": "2.0.0",
+      "numpy": "2.4.6",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.15.0",
+      "faiss-cpu": "1.16.1",
+      "fastapi": "0.165.2"
+    }
+  },
+  "hardware": {
+    "machine": "arm64",
+    "processor": "Apple M1 Max",
+    "installed_ram_bytes": 34359738368
+  },
+  "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+  "source_sha256": {
+    "nws-glossary.json": "a96acb3dbca51b4ef71cf71edbbb9bf214e22cd54938a34cd5d51babd2b7be23"
+  },
+  "mode": "hybrid",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "documents": 3173,
+  "chunks": 3257,
+  "indexing_seconds": 31.435636499896646,
+  "unchanged_rerun_seconds": 0.002356416080147028,
+  "unchanged_vectors_encoded": 0,
+  "catalog_bytes": 10301440,
+  "encoder_weights_bytes": 90868376,
+  "indexing_peak_rss_bytes": 1169031168,
+  "questions": [
+    "What is a rain shadow?",
+    "Which instrument measures atmospheric pressure?",
+    "What does virga mean?",
+    "Which map line joins places with the same temperature?",
+    "What is the dew point in Lyon right now?"
+  ],
+  "first_load_and_answer_ms": 3679.857916897163,
+  "warm_trials": 30,
+  "warm_latency_ms": [
+    7.618917152285576,
+    8.304124930873513,
+    7.4606251437217,
+    7.728042080998421,
+    6.9066251162439585,
+    7.079542148858309,
+    7.752917008474469,
+    6.208958802744746,
+    6.772291846573353,
+    6.305207964032888,
+    6.252125138416886,
+    6.492417072877288,
+    6.047917064279318,
+    6.538416957482696,
+    6.266083102673292,
+    6.024959031492472,
+    6.731749977916479,
+    6.31945813074708,
+    6.536582950502634,
+    6.321749882772565,
+    6.235624896362424,
+    6.749499822035432,
+    6.136916810646653,
+    6.37054187245667,
+    6.124499952420592,
+    6.096249911934137,
+    6.593415979295969,
+    6.291208090260625,
+    6.527208024635911,
+    6.218834081664681
+  ],
+  "warm_mean_ms": 6.633757031522691,
+  "warm_p50_ms": 6.37054187245667,
+  "warm_p95_ms": 7.752917008474469,
+  "serving_peak_rss_bytes": 470269952
+}

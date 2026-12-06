@@ -1,5 +1,7 @@
 from pathlib import Path
+
 import numpy as np
+
 
 class FaissVectorStore:
     def __init__(self):
@@ -8,6 +10,7 @@ class FaissVectorStore:
         except ImportError as exc:
             raise RuntimeError("Install faiss-cpu from requirements.txt") from exc
         self.faiss = faiss
+        faiss.omp_set_num_threads(1)
         self.index = None
 
     def build(self, vectors):
@@ -21,6 +24,7 @@ class FaissVectorStore:
         if self.index is None:
             raise RuntimeError("Index has not been loaded or built")
         query = np.ascontiguousarray(query_vector.reshape(1, -1), dtype="float32")
+        self.faiss.omp_set_num_threads(1)
         scores, ids = self.index.search(query, min(top_k, self.index.ntotal))
         return scores[0], ids[0]
 

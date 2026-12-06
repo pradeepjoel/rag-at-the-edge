@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>API reference · Field Index</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <main class="wrap api-page">
+      <a href="/">← Reference desk</a>
+      <h1>Local API</h1>
+      <p>Use the same catalog and retrieval policy as the search interface.</p>
+      <h2><code>POST /api/ask</code></h2>
+      <p>
+        Send a question and choose a retrieval mode available in the catalog.
+      </p>
+      <pre>
+curl http://127.0.0.1:8765/api/ask \
+  -H 'Content-Type: application/json' \
+  -d '{"question":"What is virga?","mode":"lexical","top_k":4}'</pre
+      >
+      <p>
+        The response includes the answer, cited spans, ranked passages, evidence
+        score, threshold, latency and build identifier. An abstention includes a
+        reason. Set <code>answer_style</code> to <code>synthesis</code> to use a
+        model configured on the local server.
+      </p>
+      <h2><code>GET /api/index</code></h2>
+      <p>
+        Read the enabled modes, source checksums, record counts, length
+        distribution and model revision.
+      </p>
+      <h2><code>GET /health</code></h2>
+      <p>Read the serving status and current catalog revision.</p>
+      <p>
+        <a href="/openapi.json">Open the machine-readable OpenAPI schema ↗</a>
+      </p>
+    </main>
+  </body>
+</html>

@@ -15,3 +15,7 @@ data/raw/
 Thumbs.db
 .vscode/
 .idea/
+
+.ruff_cache/
+*.egg-info/
+dist/

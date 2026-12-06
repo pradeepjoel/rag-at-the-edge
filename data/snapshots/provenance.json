@@ -1,0 +1,10 @@
+{
+  "file": "nws-glossary.json",
+  "source": "https://api.weather.gov/glossary",
+  "publisher": "U.S. National Weather Service",
+  "retrieved_utc_date": "2026-12-05",
+  "sha256": "a96acb3dbca51b4ef71cf71edbbb9bf214e22cd54938a34cd5d51babd2b7be23",
+  "records": 3183,
+  "usage_terms": "https://www.weather.gov/disclaimer",
+  "api_documentation": "https://www.weather.gov/documentation/services-web-api"
+}

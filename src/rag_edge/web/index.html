@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Field Index · RAG at the Edge</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script defer src="/assets/app.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap mast-inner">
+        <div class="brand">
+          <span class="mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i></span
+          >Field Index
+        </div>
+        <div class="product">RAG at the Edge</div>
+        <a class="api-link" href="/docs">API docs ↗</a>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="heading">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> Local document search</p>
+          <h1 id="heading">Reference desk</h1>
+        </div>
+        <p id="subtitle" class="subtitle">
+          Search the local collection and inspect the evidence behind each
+          answer.
+        </p>
+      </div>
+      <div class="layout">
+        <div class="workspace">
+          <form id="searchform" class="search-panel">
+            <label for="question">Ask the index</label>
+            <div class="query-row">
+              <input
+                id="question"
+                name="question"
+                maxlength="2000"
+                autocomplete="off"
+                required
+                placeholder="Enter a question"
+              /><button class="submit" id="submit" type="submit">
+                Search <span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <div class="search-settings">
+              <fieldset id="modes">
+                <legend>Retrieval</legend>
+                <div class="segments" id="options"></div>
+              </fieldset>
+              <label class="answer-style" id="style-row" hidden
+                >Answer style
+                <select id="style">
+                  <option value="extractive">Source extract</option>
+                  <option value="synthesis">Local synthesis</option>
+                </select>
+              </label>
+            </div>
+            <div
+              class="suggestions"
+              id="examples"
+              aria-label="Example questions"
+            ></div>
+          </form>
+          <section
+            id="answer-card"
+            class="answer-card"
+            aria-live="polite"
+            aria-busy="false"
+            aria-labelledby="answer-label"
+          >
+            <div class="card-top">
+              <h2 id="answer-label">Answer</h2>
+              <span id="latency" class="latency"></span>
+            </div>
+            <div id="answer"><p class="muted">Loading the index…</p></div>
+          </section>
+          <section class="matches" aria-labelledby="matches-title">
+            <div class="card-top">
+              <h2 id="matches-title">Retrieved evidence</h2>
+              <span id="count" class="latency"></span>
+            </div>
+            <div id="hits"></div>
+          </section>
+        </div>
+        <aside class="profile" aria-labelledby="profile-title">
+          <div class="profile-top">
+            <p class="eyebrow">Corpus profile</p>
+            <span class="profile-icon" aria-hidden="true">▤</span>
+          </div>
+          <h2 id="profile-title">Local collection</h2>
+          <p id="source-name" class="source-name"></p>
+          <div class="stats">
+            <div><strong id="documents">—</strong><span>Documents</span></div>
+            <div><strong id="chunks">—</strong><span>Passages</span></div>
+          </div>
+          <div id="distribution" hidden>
+            <h3>Document length</h3>
+            <div id="bars"></div>
+            <p class="axis">Words per document · count at right</p>
+          </div>
+          <div class="index-detail">
+            <span>Index revision</span><code id="revision">—</code>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>

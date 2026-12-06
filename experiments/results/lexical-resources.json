@@ -1,0 +1,77 @@
+{
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "python": "3.11.14",
+    "sqlite": "3.54.1",
+    "packages": {
+      "rag-at-the-edge": "2.0.0",
+      "fastapi": "0.165.2"
+    }
+  },
+  "hardware": {
+    "machine": "arm64",
+    "processor": "Apple M1 Max",
+    "installed_ram_bytes": 34359738368
+  },
+  "build_id": "bc8c0b96cd7dca1a14960e96a3f145ad892a6bc6fb682779a24c960aaaae89d9",
+  "source_sha256": {
+    "nws-glossary.json": "a96acb3dbca51b4ef71cf71edbbb9bf214e22cd54938a34cd5d51babd2b7be23"
+  },
+  "mode": "lexical",
+  "model": null,
+  "revision": null,
+  "documents": 3173,
+  "chunks": 3257,
+  "indexing_seconds": 0.09633770794607699,
+  "unchanged_rerun_seconds": 0.0013367498759180307,
+  "unchanged_vectors_encoded": 0,
+  "catalog_bytes": 2879488,
+  "encoder_weights_bytes": 0,
+  "indexing_peak_rss_bytes": 39813120,
+  "questions": [
+    "What is a rain shadow?",
+    "Which instrument measures atmospheric pressure?",
+    "What does virga mean?",
+    "Which map line joins places with the same temperature?",
+    "What is the dew point in Lyon right now?"
+  ],
+  "first_load_and_answer_ms": 2.193167107179761,
+  "warm_trials": 30,
+  "warm_latency_ms": [
+    1.0968749411404133,
+    1.2939998414367437,
+    0.931750051677227,
+    1.2769168242812157,
+    1.066667027771473,
+    0.9639998897910118,
+    1.0906250681728125,
+    0.7292090449482203,
+    1.4196669217199087,
+    1.7036250792443752,
+    1.1523340363055468,
+    1.3310420326888561,
+    0.659832963719964,
+    0.9867919143289328,
+    0.8717910386621952,
+    1.0565000120550394,
+    1.1286670342087746,
+    0.6242080125957727,
+    1.0307079646736383,
+    0.8201249875128269,
+    0.7193749770522118,
+    0.9804170113056898,
+    0.6187502294778824,
+    1.0296250693500042,
+    0.9530829265713692,
+    0.8056249935179949,
+    1.2925420887768269,
+    0.7257908582687378,
+    1.0262499563395977,
+    0.8730418048799038
+  ],
+  "warm_mean_ms": 1.008661153415839,
+  "warm_p50_ms": 0.9867919143289328,
+  "warm_p95_ms": 1.4196669217199087,
+  "serving_peak_rss_bytes": 29556736
+}

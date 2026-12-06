@@ -1,0 +1,64 @@
+{"id": "dev-01", "split": "dev", "kind": "lookup", "question": "What does virga mean?", "terms": ["Virga"], "evidence": "evaporating before reaching the ground"}
+{"id": "dev-02", "split": "dev", "kind": "lookup", "question": "Define albedo.", "terms": ["Albedo"], "evidence": "fraction of radiation"}
+{"id": "dev-03", "split": "dev", "kind": "lookup", "question": "What does a hygrometer measure?", "terms": ["Hygrometer"], "evidence": "humidity of the air"}
+{"id": "dev-04", "split": "dev", "kind": "lookup", "question": "What is a rain shadow?", "terms": ["Rain Shadow"], "evidence": "reduced precipitation"}
+{"id": "dev-05", "split": "dev", "kind": "lookup", "question": "How does the glossary define ceiling?", "terms": ["Ceiling"], "evidence": "lowest broken or overcast"}
+{"id": "dev-06", "split": "dev", "kind": "lookup", "question": "What does graupel refer to?", "terms": ["Graupel"], "evidence": "snow pellets"}
+{"id": "dev-07", "split": "dev", "kind": "lookup", "question": "What is meant by a land breeze?", "terms": ["Land Breeze"], "evidence": "land to sea"}
+{"id": "dev-08", "split": "dev", "kind": "lookup", "question": "How is wind shear defined?", "terms": ["Wind Shear"], "evidence": "wind velocity changes"}
+{"id": "dev-09", "split": "dev", "kind": "description", "question": "What instrument uses a laser to find the height of a cloud base?", "terms": ["Ceilometer"], "evidence": "height of a cloud base"}
+{"id": "dev-10", "split": "dev", "kind": "description", "question": "What map line joins places that have the same air pressure?", "terms": ["Isobar"], "evidence": "equal pressure"}
+{"id": "dev-11", "split": "dev", "kind": "description", "question": "Which device on a balloon radios back pressure and humidity measurements?", "terms": ["Radiosonde"], "evidence": "carried aloft by a balloon"}
+{"id": "dev-12", "split": "dev", "kind": "description", "question": "What is the name for air being forced up a mountainside and cooling?", "terms": ["Orographic Lifting"], "evidence": "forced to rise and cool"}
+{"id": "dev-13", "split": "dev", "kind": "description", "question": "Which weather term describes ice changing directly into vapor?", "terms": ["Sublimation"], "evidence": "solid phase directly"}
+{"id": "dev-14", "split": "dev", "kind": "description", "question": "What do you call a tornado spinning over water?", "terms": ["Waterspout"], "evidence": "tornado occurring over water"}
+{"id": "dev-15", "split": "dev", "kind": "description", "question": "Which term describes a hurricane pushing sea level above its normal value?", "terms": ["Storm Surge"], "evidence": "abnormal rise in sea level"}
+{"id": "dev-16", "split": "dev", "kind": "description", "question": "Which gauge collects the amount of rainfall?", "terms": ["Rain Gauge"], "evidence": "quantity of rain"}
+{"id": "dev-17", "split": "dev", "kind": "description", "question": "Which chart tracks a river's stage or discharge over time?", "terms": ["Hydrograph"], "evidence": "with respect to time"}
+{"id": "dev-18", "split": "dev", "kind": "description", "question": "What are high wispy clouds made of ice crystals called?", "terms": ["Cirrus"], "evidence": "ice crystals"}
+{"id": "dev-19", "split": "dev", "kind": "description", "question": "What is the boundary between moist air and dry air in the Great Plains?", "terms": ["Dry Line"], "evidence": "moist and dry air masses"}
+{"id": "dev-20", "split": "dev", "kind": "description", "question": "What process turns liquid water into a gas?", "terms": ["Evaporation"], "evidence": "liquid changing into a vapor"}
+{"id": "dev-21", "split": "dev", "kind": "description", "question": "What do we call a downdraft with a small outflow area and short-lived peak winds?", "terms": ["Microburst"], "evidence": "convective downdraft"}
+{"id": "dev-22", "split": "dev", "kind": "description", "question": "Which term denotes a storm-scale rotating region in a supercell?", "terms": ["Mesocyclone"], "evidence": "storm-scale region of rotation"}
+{"id": "dev-23", "split": "dev", "kind": "description", "question": "Which process carries an atmospheric property along with the wind?", "terms": ["Advection"], "evidence": "transport of an atmospheric property"}
+{"id": "dev-24", "split": "dev", "kind": "description", "question": "What quantity measures the rotation of air in a horizontal plane?", "terms": ["Vorticity"], "evidence": "rotation of air"}
+{"id": "dev-25", "split": "dev", "kind": "outside", "question": "Who composed the opera The Magic Flute?", "terms": [], "evidence": ""}
+{"id": "dev-26", "split": "dev", "kind": "outside", "question": "How do I bake a sourdough loaf?", "terms": [], "evidence": ""}
+{"id": "dev-27", "split": "dev", "kind": "outside", "question": "What is the population of Madrid?", "terms": [], "evidence": ""}
+{"id": "dev-28", "split": "dev", "kind": "outside", "question": "Where can I buy a replacement battery for my rain gauge?", "terms": [], "evidence": ""}
+{"id": "dev-29", "split": "dev", "kind": "outside", "question": "How much does a radiosonde cost in euros?", "terms": [], "evidence": ""}
+{"id": "dev-30", "split": "dev", "kind": "time_specific", "question": "How strong is the sea breeze in Miami today?", "terms": [], "evidence": ""}
+{"id": "dev-31", "split": "dev", "kind": "time_specific", "question": "Will the wind near Denver change direction tonight?", "terms": [], "evidence": ""}
+{"id": "dev-32", "split": "dev", "kind": "time_specific", "question": "What is the visibility at the airport right now?", "terms": [], "evidence": ""}
+{"id": "test-01", "split": "test", "kind": "lookup", "question": "What is meant by the dew point?", "terms": ["Dew Point"], "evidence": "reach saturation"}
+{"id": "test-02", "split": "test", "kind": "lookup", "question": "What is the definition of drizzle?", "terms": ["Drizzle"], "evidence": "minute droplets"}
+{"id": "test-03", "split": "test", "kind": "lookup", "question": "How does an anemometer work as a measuring instrument?", "terms": ["Anemometer"], "evidence": "speed of the wind"}
+{"id": "test-04", "split": "test", "kind": "lookup", "question": "What is a katabatic wind?", "terms": ["Katabatic Wind"], "evidence": "flowing downhill"}
+{"id": "test-05", "split": "test", "kind": "lookup", "question": "What does a weather observer mean by relative humidity?", "terms": ["Relative Humidity"], "evidence": "expressed in percent"}
+{"id": "test-06", "split": "test", "kind": "lookup", "question": "What is a lenticular cloud?", "terms": ["Lenticular Cloud"], "evidence": "lens-shaped"}
+{"id": "test-07", "split": "test", "kind": "lookup", "question": "Explain the word watershed.", "terms": ["Watershed"], "evidence": "drains toward a common watercourse"}
+{"id": "test-08", "split": "test", "kind": "lookup", "question": "How is cold front defined?", "terms": ["Cold Front"], "evidence": "cooler, denser mass"}
+{"id": "test-09", "split": "test", "kind": "description", "question": "Which instrument measures the pressure of the atmosphere?", "terms": ["Barometer"], "evidence": "measures atmospheric pressure"}
+{"id": "test-10", "split": "test", "kind": "description", "question": "What name is given to a line through places with the same temperature?", "terms": ["Isotherm"], "evidence": "equal temperature"}
+{"id": "test-11", "split": "test", "kind": "description", "question": "What do we call rain that turns into a glaze as soon as it touches the ground?", "terms": ["Freezing Rain"], "evidence": "freezes into glaze"}
+{"id": "test-12", "split": "test", "kind": "description", "question": "What breeze blows from the cooler ocean onto warm land during daylight?", "terms": ["Sea Breeze"], "evidence": "cool ocean surface"}
+{"id": "test-13", "split": "test", "kind": "description", "question": "What term describes air getting warmer as you go higher through a layer?", "terms": ["Temperature Inversion"], "evidence": "air temperature increases with height"}
+{"id": "test-14", "split": "test", "kind": "description", "question": "What do we call the water released if all the snow on the ground were melted?", "terms": ["Snow Water Equivalent"], "evidence": "melting accumulated snow"}
+{"id": "test-15", "split": "test", "kind": "description", "question": "What kind of radar measures motion toward or away from its antenna?", "terms": ["Doppler Radar"], "evidence": "radial velocity"}
+{"id": "test-16", "split": "test", "kind": "description", "question": "What optical effect looks like a bright ring around the sun or moon?", "terms": ["Halo"], "evidence": "arcs centered on the sun or moon"}
+{"id": "test-17", "split": "test", "kind": "description", "question": "What term refers to ice pellets that bounce when they hit a hard surface?", "terms": ["Sleet"], "evidence": "pellets of ice"}
+{"id": "test-18", "split": "test", "kind": "description", "question": "What sound is produced when gases expand during a lightning discharge?", "terms": ["Thunder"], "evidence": "rapidly expanding gases"}
+{"id": "test-19", "split": "test", "kind": "description", "question": "Which weather variable expresses pressure change over a distance?", "terms": ["Pressure Gradient"], "evidence": "pressure change"}
+{"id": "test-20", "split": "test", "kind": "description", "question": "What type of fog forms as warm air travels over a colder surface?", "terms": ["Advection Fog"], "evidence": "warm air flows over a cold surface"}
+{"id": "test-21", "split": "test", "kind": "description", "question": "What name is given to tiny ice plates suspended in turbulent river water?", "terms": ["Frazil Ice"], "evidence": "ice suspended in water"}
+{"id": "test-22", "split": "test", "kind": "description", "question": "Which process changes a vapor into a liquid?", "terms": ["Condensation"], "evidence": "vapor becomes a liquid"}
+{"id": "test-23", "split": "test", "kind": "description", "question": "Which map line joins places with the same rainfall total?", "terms": ["Isohyet"], "evidence": "equal precipitation amounts"}
+{"id": "test-24", "split": "test", "kind": "description", "question": "What instrument measures humidity with wet and dry thermometers?", "terms": ["Psychrometer"], "evidence": "two similar thermometers"}
+{"id": "test-25", "split": "test", "kind": "outside", "question": "What are the opening hours of the Louvre museum?", "terms": [], "evidence": ""}
+{"id": "test-26", "split": "test", "kind": "outside", "question": "How do I tune the strings of a violin?", "terms": [], "evidence": ""}
+{"id": "test-27", "split": "test", "kind": "outside", "question": "Which club won the football tournament in 2010?", "terms": [], "evidence": ""}
+{"id": "test-28", "split": "test", "kind": "outside", "question": "Who sells the cheapest barometer in Paris?", "terms": [], "evidence": ""}
+{"id": "test-29", "split": "test", "kind": "outside", "question": "What is the serial number on my anemometer?", "terms": [], "evidence": ""}
+{"id": "test-30", "split": "test", "kind": "time_specific", "question": "Will it rain in Boston tomorrow?", "terms": [], "evidence": ""}
+{"id": "test-31", "split": "test", "kind": "time_specific", "question": "What is the dew point in Lyon right now?", "terms": [], "evidence": ""}
+{"id": "test-32", "split": "test", "kind": "time_specific", "question": "How many inches of snow fell here last night?", "terms": [], "evidence": ""}

@@ -1,1 +1,3 @@
-__version__ = "1.0.0"
+"""Local document retrieval and evidence evaluation."""
+
+__version__ = "2.0.0"

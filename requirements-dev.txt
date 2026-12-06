@@ -1,1 +1,4 @@
--r requirements.txt\npytest>=8.0\n
+-r requirements.txt
+httpx>=0.27,<1
+pytest>=8,<10
+ruff>=0.11,<1

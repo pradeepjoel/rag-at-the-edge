@@ -1,0 +1,3181 @@
+{
+  "environment": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "python": "3.11.14",
+    "sqlite": "3.54.1",
+    "packages": {
+      "rag-at-the-edge": "2.0.0",
+      "numpy": "2.4.6",
+      "sentence-transformers": "5.7.0",
+      "torch": "2.15.0",
+      "faiss-cpu": "1.16.1",
+      "fastapi": "0.165.2"
+    }
+  },
+  "build_id": "061942a829508f80d810d48973c6033e2c389f2057e9649576d56d7d741a361e",
+  "inputs": {
+    "nws-glossary.json": "a96acb3dbca51b4ef71cf71edbbb9bf214e22cd54938a34cd5d51babd2b7be23"
+  },
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "top_k": 5,
+  "labels_sha256": "7c6201b18b08be9425fdc17c69ac658476995a3e7c145a2c5dcb109e379abd51",
+  "split": "test",
+  "thresholds": {
+    "lexical": 0.7,
+    "dense": 0.5,
+    "hybrid": 0.45
+  },
+  "calibration": {
+    "lexical": [
+      {
+        "threshold": 0.0,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.05,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.1,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.15,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.2,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.25,
+        "balanced_utility": 0.5416666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.5
+      },
+      {
+        "threshold": 0.3,
+        "balanced_utility": 0.6666666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.75
+      },
+      {
+        "threshold": 0.35,
+        "balanced_utility": 0.7291666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.4,
+        "balanced_utility": 0.7291666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.45,
+        "balanced_utility": 0.7083333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.5,
+        "balanced_utility": 0.7083333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.55,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.65,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.75,
+        "balanced_utility": 0.7291666666666666,
+        "answerable_success": 0.4583333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.8,
+        "balanced_utility": 0.7291666666666666,
+        "answerable_success": 0.4583333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.85,
+        "balanced_utility": 0.6875,
+        "answerable_success": 0.375,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "balanced_utility": 0.6666666666666666,
+        "answerable_success": 0.3333333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "balanced_utility": 0.6666666666666666,
+        "answerable_success": 0.3333333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "balanced_utility": 0.6666666666666666,
+        "answerable_success": 0.3333333333333333,
+        "unanswerable_abstention": 1.0
+      }
+    ],
+    "dense": [
+      {
+        "threshold": 0.0,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.05,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.1,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.15,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.2,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.25,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.3,
+        "balanced_utility": 0.6875,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.75
+      },
+      {
+        "threshold": 0.35,
+        "balanced_utility": 0.6875,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.75
+      },
+      {
+        "threshold": 0.4,
+        "balanced_utility": 0.75,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.45,
+        "balanced_utility": 0.75,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.5,
+        "balanced_utility": 0.8125,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.55,
+        "balanced_utility": 0.7916666666666667,
+        "answerable_success": 0.5833333333333334,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.65,
+        "balanced_utility": 0.7291666666666666,
+        "answerable_success": 0.4583333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "balanced_utility": 0.6458333333333334,
+        "answerable_success": 0.2916666666666667,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.75,
+        "balanced_utility": 0.6041666666666666,
+        "answerable_success": 0.20833333333333334,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.8,
+        "balanced_utility": 0.5625,
+        "answerable_success": 0.125,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.85,
+        "balanced_utility": 0.5208333333333334,
+        "answerable_success": 0.041666666666666664,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.0,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.0,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.0,
+        "unanswerable_abstention": 1.0
+      }
+    ],
+    "hybrid": [
+      {
+        "threshold": 0.0,
+        "balanced_utility": 0.5208333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.05,
+        "balanced_utility": 0.5208333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.1,
+        "balanced_utility": 0.5208333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.375
+      },
+      {
+        "threshold": 0.15,
+        "balanced_utility": 0.6458333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.625
+      },
+      {
+        "threshold": 0.2,
+        "balanced_utility": 0.6458333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.625
+      },
+      {
+        "threshold": 0.25,
+        "balanced_utility": 0.6458333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.625
+      },
+      {
+        "threshold": 0.3,
+        "balanced_utility": 0.7083333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.75
+      },
+      {
+        "threshold": 0.35,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.875
+      },
+      {
+        "threshold": 0.4,
+        "balanced_utility": 0.8333333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.45,
+        "balanced_utility": 0.8333333333333333,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.5,
+        "balanced_utility": 0.8125,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.55,
+        "balanced_utility": 0.8125,
+        "answerable_success": 0.625,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.6,
+        "balanced_utility": 0.7708333333333333,
+        "answerable_success": 0.5416666666666666,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.65,
+        "balanced_utility": 0.7291666666666666,
+        "answerable_success": 0.4583333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.7,
+        "balanced_utility": 0.7083333333333334,
+        "answerable_success": 0.4166666666666667,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.75,
+        "balanced_utility": 0.6875,
+        "answerable_success": 0.375,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.8,
+        "balanced_utility": 0.6666666666666666,
+        "answerable_success": 0.3333333333333333,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.85,
+        "balanced_utility": 0.625,
+        "answerable_success": 0.25,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.9,
+        "balanced_utility": 0.5625,
+        "answerable_success": 0.125,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 0.95,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.0,
+        "unanswerable_abstention": 1.0
+      },
+      {
+        "threshold": 1.0,
+        "balanced_utility": 0.5,
+        "answerable_success": 0.0,
+        "unanswerable_abstention": 1.0
+      }
+    ]
+  },
+  "results": {
+    "lexical": {
+      "summary": {
+        "questions": 32,
+        "answerable": 24,
+        "unanswerable": 8,
+        "recall_at_k": 0.8333333333333334,
+        "mrr_at_k": 0.7361111111111112,
+        "answerable_success": 0.375,
+        "unanswerable_abstention": 1.0,
+        "answered": 11,
+        "answered_accuracy": 0.8181818181818182,
+        "citation_verbatim_rate": 1.0,
+        "latency_p50_ms": 0.8356671314686537,
+        "latency_p95_ms": 1.4632910024374723
+      },
+      "slices": {
+        "description": {
+          "questions": 16,
+          "answerable": 16,
+          "unanswerable": 0,
+          "recall_at_k": 0.75,
+          "mrr_at_k": 0.6041666666666666,
+          "answerable_success": 0.125,
+          "unanswerable_abstention": null,
+          "answered": 4,
+          "answered_accuracy": 0.5,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 1.1199170257896185,
+          "latency_p95_ms": 1.472541829571128
+        },
+        "lookup": {
+          "questions": 8,
+          "answerable": 8,
+          "unanswerable": 0,
+          "recall_at_k": 1.0,
+          "mrr_at_k": 1.0,
+          "answerable_success": 0.875,
+          "unanswerable_abstention": null,
+          "answered": 7,
+          "answered_accuracy": 1.0,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 0.7050421554595232,
+          "latency_p95_ms": 0.918499892577529
+        },
+        "outside": {
+          "questions": 5,
+          "answerable": 0,
+          "unanswerable": 5,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 1.0,
+          "answered": 0,
+          "answered_accuracy": null,
+          "citation_verbatim_rate": null,
+          "latency_p50_ms": 0.5703750066459179,
+          "latency_p95_ms": 0.7386249490082264
+        },
+        "time_specific": {
+          "questions": 3,
+          "answerable": 0,
+          "unanswerable": 3,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 1.0,
+          "answered": 0,
+          "answered_accuracy": null,
+          "citation_verbatim_rate": null,
+          "latency_p50_ms": 0.6914159748703241,
+          "latency_p95_ms": 0.7747500203549862
+        }
+      },
+      "questions": [
+        {
+          "id": "test-01",
+          "kind": "lookup",
+          "question": "What is meant by the dew point?",
+          "gold": [
+            "nws:dew%20point"
+          ],
+          "expected_evidence": "reach saturation",
+          "retrieved": [
+            "nws:dew%20point",
+            "nws:dew%20point%20depression",
+            "nws:dew%20point%20front",
+            "nws:frost%20point",
+            "nws:isodrosotherm"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:dew%20point",
+          "candidate_excerpt": "(Abbrev. DWPT) - A measure of atmospheric moisture. It is the temperature to which air must be cooled in order to reach saturation (assuming air pressure and moisture content are constant).",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.918499892577529,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-02",
+          "kind": "lookup",
+          "question": "What is the definition of drizzle?",
+          "gold": [
+            "nws:drizzle"
+          ],
+          "expected_evidence": "minute droplets",
+          "retrieved": [
+            "nws:drizzle",
+            "nws:freezing%20drizzle",
+            "nws:freezing%20drizzle%20advisory",
+            "nws:dz",
+            "nws:zl"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:drizzle",
+          "candidate_excerpt": "Precipitation consisting of numerous minute droplets of water less than 0.5 mm (500 micrometers) in diameter.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.5078751128166914,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-03",
+          "kind": "lookup",
+          "question": "How does an anemometer work as a measuring instrument?",
+          "gold": [
+            "nws:anemometer"
+          ],
+          "expected_evidence": "speed of the wind",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:instrument%20shelter",
+            "nws:barometer",
+            "nws:thermometer",
+            "nws:climometer"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.75,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.688415952026844,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-04",
+          "kind": "lookup",
+          "question": "What is a katabatic wind?",
+          "gold": [
+            "nws:katabatic%20wind"
+          ],
+          "expected_evidence": "flowing downhill",
+          "retrieved": [
+            "nws:katabatic%20wind",
+            "nws:fall%20wind",
+            "nws:wind%20field",
+            "nws:relative%20wind",
+            "nws:sustained%20wind"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:katabatic%20wind",
+          "candidate_excerpt": "A wind that is created by air flowing downhill.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.7696659304201603,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-05",
+          "kind": "lookup",
+          "question": "What does a weather observer mean by relative humidity?",
+          "gold": [
+            "nws:relative%20humidity"
+          ],
+          "expected_evidence": "expressed in percent",
+          "retrieved": [
+            "nws:relative%20humidity",
+            "nws:humidity",
+            "nws:humidity%20recovery",
+            "nws:rh",
+            "nws:thermal%20belt"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.5,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:relative%20humidity",
+          "candidate_excerpt": "A dimensionless ratio, expressed in percent, of the amount of atmospheric moisture present relative to the amount that would be present if the air were saturated. Since the latter amount is dependent on temperature, relative humidity is a function of both moisture content and temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.9076669812202454,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-06",
+          "kind": "lookup",
+          "question": "What is a lenticular cloud?",
+          "gold": [
+            "nws:lenticular%20cloud"
+          ],
+          "expected_evidence": "lens-shaped",
+          "retrieved": [
+            "nws:lenticular%20cloud",
+            "nws:cloud%20tags",
+            "nws:cloud%20movement",
+            "nws:in-cloud%20lightning",
+            "nws:billow%20cloud"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:lenticular%20cloud",
+          "candidate_excerpt": "A very smooth, round or oval, lens-shaped cloud that is often seen, singly or stacked in groups, near or in the lee of a mountain ridge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.7050421554595232,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-07",
+          "kind": "lookup",
+          "question": "Explain the word watershed.",
+          "gold": [
+            "nws:watershed"
+          ],
+          "expected_evidence": "drains toward a common watercourse",
+          "retrieved": [
+            "nws:watershed",
+            "nws:interbasin%20transfer",
+            "nws:divide",
+            "nws:drainage%20area",
+            "nws:catchment%20area"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:watershed",
+          "candidate_excerpt": "Land area from which water drains toward a common watercourse in a natural basin.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.5070420447736979,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-08",
+          "kind": "lookup",
+          "question": "How is cold front defined?",
+          "gold": [
+            "nws:cold%20front"
+          ],
+          "expected_evidence": "cooler, denser mass",
+          "retrieved": [
+            "nws:cold%20front",
+            "nws:back%20door%20cold%20front",
+            "nws:arctic%20front",
+            "nws:cold%20occlusion",
+            "nws:pseudo-cold%20front"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 1.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:cold%20front",
+          "candidate_excerpt": "A zone separating two air masses, of which the cooler, denser mass is advancing and replacing the warmer.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.7884579245001078,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-09",
+          "kind": "description",
+          "question": "Which instrument measures the pressure of the atmosphere?",
+          "gold": [
+            "nws:barometer"
+          ],
+          "expected_evidence": "measures atmospheric pressure",
+          "retrieved": [
+            "nws:barometer",
+            "nws:mercury%20barometer",
+            "nws:aneroid%20barometer",
+            "nws:evaporimeter",
+            "nws:instrument%20shelter"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.75,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.0055000893771648,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-10",
+          "kind": "description",
+          "question": "What name is given to a line through places with the same temperature?",
+          "gold": [
+            "nws:isotherm"
+          ],
+          "expected_evidence": "equal temperature",
+          "retrieved": [
+            "nws:meridian",
+            "nws:straight-line%20hodograph",
+            "nws:dry%20line",
+            "nws:equi-potential%20line",
+            "nws:green%20line"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.42857142857142855,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:meridian",
+          "candidate_excerpt": "An imaginary line on the earth's surface passing through both geographic poles and through any given point on the planet, also called a line of longitude.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 1.1199170257896185,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-11",
+          "kind": "description",
+          "question": "What do we call rain that turns into a glaze as soon as it touches the ground?",
+          "gold": [
+            "nws:freezing%20rain"
+          ],
+          "expected_evidence": "freezes into glaze",
+          "retrieved": [
+            "nws:freezing%20rain",
+            "nws:glaze",
+            "nws:turning%20point",
+            "nws:freezing%20drizzle",
+            "nws:confined%20ground%20water"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.375,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:freezing%20rain",
+          "candidate_excerpt": "Rain that falls as a liquid but freezes into glaze upon contact with the ground.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.8356671314686537,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-12",
+          "kind": "description",
+          "question": "What breeze blows from the cooler ocean onto warm land during daylight?",
+          "gold": [
+            "nws:sea%20breeze"
+          ],
+          "expected_evidence": "cool ocean surface",
+          "retrieved": [
+            "nws:sea%20breeze",
+            "nws:land%20breeze",
+            "nws:offshore%20breeze",
+            "nws:onshore%20breeze",
+            "nws:lake%20breeze"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6666666666666666,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:sea%20breeze",
+          "candidate_excerpt": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 0.9673340246081352,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-13",
+          "kind": "description",
+          "question": "What term describes air getting warmer as you go higher through a layer?",
+          "gold": [
+            "nws:temperature%20inversion"
+          ],
+          "expected_evidence": "air temperature increases with height",
+          "retrieved": [
+            "nws:cape",
+            "nws:marine%20inversion",
+            "nws:laminar",
+            "nws:dry%20crack",
+            "nws:convective%20boundary%20layer"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.375,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:cape",
+          "candidate_excerpt": "temperature profile and the path of a rising air parcel, over the layer within which the latter is warmer than the former.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 1.1389169376343489,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-14",
+          "kind": "description",
+          "question": "What do we call the water released if all the snow on the ground were melted?",
+          "gold": [
+            "nws:snow%20water%20equivalent"
+          ],
+          "expected_evidence": "melting accumulated snow",
+          "retrieved": [
+            "nws:confined%20ground%20water",
+            "nws:snow%20water%20equivalent",
+            "nws:water%20equivalent",
+            "nws:liquid%20water%20equivalent",
+            "nws:snowpack"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.3,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:confined%20ground%20water",
+          "candidate_excerpt": "In hydrologic terms, ground water held under an aquiclude or an aquifuge, called artesian if the pressure is positive.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 1.4265000354498625,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-15",
+          "kind": "description",
+          "question": "What kind of radar measures motion toward or away from its antenna?",
+          "gold": [
+            "nws:doppler%20radar"
+          ],
+          "expected_evidence": "radial velocity",
+          "retrieved": [
+            "nws:doppler%20radar",
+            "nws:radial%20velocity",
+            "nws:mean%20doppler%20velocity",
+            "nws:servo%20loop",
+            "nws:synthetic%20aperture%20radar%20%28sar%29"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.75,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:doppler%20radar",
+          "candidate_excerpt": "Radar that can measure radial velocity, the instantaneous component of motion parallel to the radar beam (i.e., toward or away from the radar antenna).",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.472541829571128,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-16",
+          "kind": "description",
+          "question": "What optical effect looks like a bright ring around the sun or moon?",
+          "gold": [
+            "nws:halo"
+          ],
+          "expected_evidence": "arcs centered on the sun or moon",
+          "retrieved": [
+            "nws:undersun",
+            "nws:stratiform%20rings%20and%20bands",
+            "nws:glory",
+            "nws:tides",
+            "nws:brocken%20specter"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.3333333333333333,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:undersun",
+          "candidate_excerpt": "An optical effect seen by an observer above a cloud deck when looking toward the sun, as sunlight is reflected upwards off the faces of ice crystals in the cloud deck.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 1.1709160171449184,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-17",
+          "kind": "description",
+          "question": "What term refers to ice pellets that bounce when they hit a hard surface?",
+          "gold": [
+            "nws:sleet"
+          ],
+          "expected_evidence": "pellets of ice",
+          "retrieved": [
+            "nws:ice%20pellets",
+            "nws:pl",
+            "nws:sleet",
+            "nws:hard%20freeze",
+            "nws:snow%20pellets"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "evidence_score": 0.7142857142857143,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:ice%20pellets",
+          "candidate_excerpt": "(abbrev. IP) Same as Sleet; defined as pellets of ice composed of frozen or mostly frozen raindrops or refrozen partially melted snowflakes. These pellets of ice usually bounce after hitting the ground or other hard surfaces.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 1.2689169961959124,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-18",
+          "kind": "description",
+          "question": "What sound is produced when gases expand during a lightning discharge?",
+          "gold": [
+            "nws:thunder"
+          ],
+          "expected_evidence": "rapidly expanding gases",
+          "retrieved": [
+            "nws:thunder",
+            "nws:lightning",
+            "nws:lightning%20discharge",
+            "nws:lightning%20stroke",
+            "nws:staccato%20lightning"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.5714285714285714,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thunder",
+          "candidate_excerpt": "The sound caused by rapidly expanding gases in a lightning discharge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.10625009983778,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-19",
+          "kind": "description",
+          "question": "Which weather variable expresses pressure change over a distance?",
+          "gold": [
+            "nws:pressure%20gradient"
+          ],
+          "expected_evidence": "pressure change",
+          "retrieved": [
+            "nws:pressure%20gradient",
+            "nws:grad",
+            "nws:gradient",
+            "nws:pressure%20change",
+            "nws:shear"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.5714285714285714,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:pressure%20gradient",
+          "candidate_excerpt": "The amount of pressure change occurring over a given distance.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.2813329230993986,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-20",
+          "kind": "description",
+          "question": "What type of fog forms as warm air travels over a colder surface?",
+          "gold": [
+            "nws:advection%20fog"
+          ],
+          "expected_evidence": "warm air flows over a cold surface",
+          "retrieved": [
+            "nws:advection%20fog",
+            "nws:steam%20fog",
+            "nws:warm%20occlusion",
+            "nws:radiation%20fog",
+            "nws:warm%20front"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6666666666666666,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:advection%20fog",
+          "candidate_excerpt": "A fog that forms when warm air flows over a cold surface and cools from below until saturation is reached.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.4632910024374723,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-21",
+          "kind": "description",
+          "question": "What name is given to tiny ice plates suspended in turbulent river water?",
+          "gold": [
+            "nws:frazil%20ice"
+          ],
+          "expected_evidence": "ice suspended in water",
+          "retrieved": [
+            "nws:frazil%20ice",
+            "nws:ice%20crystals",
+            "nws:rime%20ice",
+            "nws:flooded%20ice",
+            "nws:synthetic%20aperture%20radar%20river%20ice%20surveillance%20%28sarris%29"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6666666666666666,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:frazil%20ice",
+          "candidate_excerpt": "In hydrologic terms, fine spicules, plates, or discoids of ice suspended in water. In rivers and lakes, frazil is formed in supercooled, turbulent water.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 1.4549591578543186,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-22",
+          "kind": "description",
+          "question": "Which process changes a vapor into a liquid?",
+          "gold": [
+            "nws:condensation"
+          ],
+          "expected_evidence": "vapor becomes a liquid",
+          "retrieved": [
+            "nws:evaporation",
+            "nws:condensation",
+            "nws:dry-adiabatic",
+            "nws:saturation%20vapor%20pressure",
+            "nws:bergeron%20process"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.75,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:evaporation",
+          "candidate_excerpt": "The process of a liquid changing into a vapor or gas, usually water in meteorology.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.873583136126399,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-23",
+          "kind": "description",
+          "question": "Which map line joins places with the same rainfall total?",
+          "gold": [
+            "nws:isohyet"
+          ],
+          "expected_evidence": "equal precipitation amounts",
+          "retrieved": [
+            "nws:map",
+            "nws:equi-potential%20line",
+            "nws:isobath",
+            "nws:storm%20total%20precipitation",
+            "nws:three-hour%20rainfall%20rate"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.2857142857142857,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:map",
+          "candidate_excerpt": "Mean Areal Precipitation- The average rainfall over a given area, generally expressed as an average depth over the area.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.9347922168672085,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-24",
+          "kind": "description",
+          "question": "What instrument measures humidity with wet and dry thermometers?",
+          "gold": [
+            "nws:psychrometer"
+          ],
+          "expected_evidence": "two similar thermometers",
+          "retrieved": [
+            "nws:thermometer",
+            "nws:sling%20psychrometer",
+            "nws:psychrometer",
+            "nws:hygrometer",
+            "nws:wet%20bulb%20globe%20temperature"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "evidence_score": 0.3333333333333333,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thermometer",
+          "candidate_excerpt": "An instrument for measuring air temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.8002500981092453,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-25",
+          "kind": "outside",
+          "question": "What are the opening hours of the Louvre museum?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:open%20lakes%20forecast",
+            "nws:breach",
+            "nws:outlet",
+            "nws:channel%20lead",
+            "nws:ice%20gorge"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.0,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:open%20lakes%20forecast",
+          "candidate_excerpt": "(GLF) - A National Weather Service marine forecast product for the U.S. waters within a Great Lake not including the waters covered by an existing Nearshore Waters Forecast (NSH).",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.7386249490082264,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-26",
+          "kind": "outside",
+          "question": "How do I tune the strings of a violin?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:md",
+            "nws:mesoscale%20discussion"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.3333333333333333,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:md",
+          "candidate_excerpt": "The MCD begins with a numerical string that gives the LAT/LON coordinates of a polygon that loosely describes the area being discussed.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.5703750066459179,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-27",
+          "kind": "outside",
+          "question": "Which club won the football tournament in 2010?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.0,
+          "candidate_reason": "no_matching_evidence",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 0.4390829708427191,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-28",
+          "kind": "outside",
+          "question": "Who sells the cheapest barometer in Paris?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:barometer",
+            "nws:mercury%20barometer",
+            "nws:aneroid%20barometer",
+            "nws:barograph",
+            "nws:barometric%20pressure"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.25,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.5027498118579388,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-29",
+          "kind": "outside",
+          "question": "What is the serial number on my anemometer?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:bartel%27s%20rotation%20number",
+            "nws:serial%20derecho",
+            "nws:smoothed%20sunspot%20number",
+            "nws:wolf%20number"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.25,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 0.6072919350117445,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-30",
+          "kind": "time_specific",
+          "question": "Will it rain in Boston tomorrow?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:tmw",
+            "nws:persistence%20forecast",
+            "nws:rain%20induced%20fog",
+            "nws:tipping-bucket%20rain%20gage",
+            "nws:rain%20gauge"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.25,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 0.6719999946653843,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-31",
+          "kind": "time_specific",
+          "question": "What is the dew point in Lyon right now?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:dew%20point%20depression",
+            "nws:dew%20point%20front",
+            "nws:dew%20point",
+            "nws:frost%20point",
+            "nws:isodrosotherm"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.4,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 0.6914159748703241,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-32",
+          "kind": "time_specific",
+          "question": "How many inches of snow fell here last night?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:lake%20effect%20snow%20squall",
+            "nws:snow%20stake",
+            "nws:adirondack%20type%20snow%20sampling%20set",
+            "nws:heavy%20snow%20warning",
+            "nws:heavy%20snow"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.42857142857142855,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 0.7747500203549862,
+          "answered": false,
+          "correct_answer": false
+        }
+      ]
+    },
+    "dense": {
+      "summary": {
+        "questions": 32,
+        "answerable": 24,
+        "unanswerable": 8,
+        "recall_at_k": 0.875,
+        "mrr_at_k": 0.7444444444444444,
+        "answerable_success": 0.6666666666666666,
+        "unanswerable_abstention": 0.875,
+        "answered": 25,
+        "answered_accuracy": 0.64,
+        "citation_verbatim_rate": 1.0,
+        "latency_p50_ms": 5.780667066574097,
+        "latency_p95_ms": 6.122125079855323
+      },
+      "slices": {
+        "description": {
+          "questions": 16,
+          "answerable": 16,
+          "unanswerable": 0,
+          "recall_at_k": 0.8125,
+          "mrr_at_k": 0.6479166666666667,
+          "answerable_success": 0.5625,
+          "unanswerable_abstention": null,
+          "answered": 16,
+          "answered_accuracy": 0.5625,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 5.874207941815257,
+          "latency_p95_ms": 6.210124818608165
+        },
+        "lookup": {
+          "questions": 8,
+          "answerable": 8,
+          "unanswerable": 0,
+          "recall_at_k": 1.0,
+          "mrr_at_k": 0.9375,
+          "answerable_success": 0.875,
+          "unanswerable_abstention": null,
+          "answered": 8,
+          "answered_accuracy": 0.875,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 5.69424987770617,
+          "latency_p95_ms": 5.971207981929183
+        },
+        "outside": {
+          "questions": 5,
+          "answerable": 0,
+          "unanswerable": 5,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 0.8,
+          "answered": 1,
+          "answered_accuracy": 0.0,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 5.7824591640383005,
+          "latency_p95_ms": 5.949041107669473
+        },
+        "time_specific": {
+          "questions": 3,
+          "answerable": 0,
+          "unanswerable": 3,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 1.0,
+          "answered": 0,
+          "answered_accuracy": null,
+          "citation_verbatim_rate": null,
+          "latency_p50_ms": 5.706458119675517,
+          "latency_p95_ms": 5.7869169395416975
+        }
+      },
+      "questions": [
+        {
+          "id": "test-01",
+          "kind": "lookup",
+          "question": "What is meant by the dew point?",
+          "gold": [
+            "nws:dew%20point"
+          ],
+          "expected_evidence": "reach saturation",
+          "retrieved": [
+            "nws:dew%20point",
+            "nws:frost%20point",
+            "nws:dwpt",
+            "nws:dew%20point%20depression",
+            "nws:dew"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8513705730438232,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:dew%20point",
+          "candidate_excerpt": "(Abbrev. DWPT) - A measure of atmospheric moisture. It is the temperature to which air must be cooled in order to reach saturation (assuming air pressure and moisture content are constant).",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.55924978107214,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-02",
+          "kind": "lookup",
+          "question": "What is the definition of drizzle?",
+          "gold": [
+            "nws:drizzle"
+          ],
+          "expected_evidence": "minute droplets",
+          "retrieved": [
+            "nws:drizzle",
+            "nws:freezing%20drizzle",
+            "nws:dz",
+            "nws:difluence",
+            "nws:dry%20line%20storm"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7640660405158997,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:drizzle",
+          "candidate_excerpt": "Precipitation consisting of numerous minute droplets of water less than 0.5 mm (500 micrometers) in diameter.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.69424987770617,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-03",
+          "kind": "lookup",
+          "question": "How does an anemometer work as a measuring instrument?",
+          "gold": [
+            "nws:anemometer"
+          ],
+          "expected_evidence": "speed of the wind",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:thermometer",
+            "nws:barometer",
+            "nws:aneroid%20barometer",
+            "nws:mercury%20barometer"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7703635692596436,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.76579081825912,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-04",
+          "kind": "lookup",
+          "question": "What is a katabatic wind?",
+          "gold": [
+            "nws:katabatic%20wind"
+          ],
+          "expected_evidence": "flowing downhill",
+          "retrieved": [
+            "nws:katabatic%20wind",
+            "nws:onshore%20breeze",
+            "nws:offshore%20breeze",
+            "nws:canyon%20wind",
+            "nws:straight-line%20winds"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8841631412506104,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:katabatic%20wind",
+          "candidate_excerpt": "A wind that is created by air flowing downhill.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.640249932184815,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-05",
+          "kind": "lookup",
+          "question": "What does a weather observer mean by relative humidity?",
+          "gold": [
+            "nws:relative%20humidity"
+          ],
+          "expected_evidence": "expressed in percent",
+          "retrieved": [
+            "nws:humidity",
+            "nws:relative%20humidity",
+            "nws:rh",
+            "nws:specific%20humidity",
+            "nws:humidity%20recovery"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.7533337473869324,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:humidity",
+          "candidate_excerpt": "Generally, a measure of the water vapor content of the air. Popularly, it is used synonymously with relative humidity.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.971207981929183,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-06",
+          "kind": "lookup",
+          "question": "What is a lenticular cloud?",
+          "gold": [
+            "nws:lenticular%20cloud"
+          ],
+          "expected_evidence": "lens-shaped",
+          "retrieved": [
+            "nws:lenticular%20cloud",
+            "nws:billow%20cloud",
+            "nws:cloud",
+            "nws:cloud%20movement",
+            "nws:nacreous%20clouds"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.85544753074646,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:lenticular%20cloud",
+          "candidate_excerpt": "A very smooth, round or oval, lens-shaped cloud that is often seen, singly or stacked in groups, near or in the lee of a mountain ridge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.780667066574097,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-07",
+          "kind": "lookup",
+          "question": "Explain the word watershed.",
+          "gold": [
+            "nws:watershed"
+          ],
+          "expected_evidence": "drains toward a common watercourse",
+          "retrieved": [
+            "nws:watershed",
+            "nws:headwaters",
+            "nws:divide",
+            "nws:catchment%20area",
+            "nws:basin"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7637253999710083,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:watershed",
+          "candidate_excerpt": "Land area from which water drains toward a common watercourse in a natural basin.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.632583983242512,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-08",
+          "kind": "lookup",
+          "question": "How is cold front defined?",
+          "gold": [
+            "nws:cold%20front"
+          ],
+          "expected_evidence": "cooler, denser mass",
+          "retrieved": [
+            "nws:cold%20front",
+            "nws:front",
+            "nws:warm%20front",
+            "nws:arctic%20front",
+            "nws:cold%20occlusion"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.815470814704895,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:cold%20front",
+          "candidate_excerpt": "A zone separating two air masses, of which the cooler, denser mass is advancing and replacing the warmer.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.745208123698831,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-09",
+          "kind": "description",
+          "question": "Which instrument measures the pressure of the atmosphere?",
+          "gold": [
+            "nws:barometer"
+          ],
+          "expected_evidence": "measures atmospheric pressure",
+          "retrieved": [
+            "nws:barometer",
+            "nws:barometric%20pressure",
+            "nws:atmospheric%20pressure",
+            "nws:mercury%20barometer",
+            "nws:thermometer"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7418978214263916,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.122125079855323,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-10",
+          "kind": "description",
+          "question": "What name is given to a line through places with the same temperature?",
+          "gold": [
+            "nws:isotherm"
+          ],
+          "expected_evidence": "equal temperature",
+          "retrieved": [
+            "nws:isotherm",
+            "nws:isodrosotherm",
+            "nws:isohel",
+            "nws:thermocline",
+            "nws:isohyet"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7047063112258911,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:isotherm",
+          "candidate_excerpt": "A line connecting points of equal temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.055457983165979,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-11",
+          "kind": "description",
+          "question": "What do we call rain that turns into a glaze as soon as it touches the ground?",
+          "gold": [
+            "nws:freezing%20rain"
+          ],
+          "expected_evidence": "freezes into glaze",
+          "retrieved": [
+            "nws:freezing%20rain",
+            "nws:glaze",
+            "nws:rain",
+            "nws:freezing%20drizzle",
+            "nws:ground%20fog"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8073081374168396,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:freezing%20rain",
+          "candidate_excerpt": "Rain that falls as a liquid but freezes into glaze upon contact with the ground.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.210124818608165,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-12",
+          "kind": "description",
+          "question": "What breeze blows from the cooler ocean onto warm land during daylight?",
+          "gold": [
+            "nws:sea%20breeze"
+          ],
+          "expected_evidence": "cool ocean surface",
+          "retrieved": [
+            "nws:sea%20breeze",
+            "nws:land%20breeze",
+            "nws:onshore%20breeze",
+            "nws:offshore%20breeze",
+            "nws:lake%20breeze"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.742989182472229,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:sea%20breeze",
+          "candidate_excerpt": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.0240409802645445,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-13",
+          "kind": "description",
+          "question": "What term describes air getting warmer as you go higher through a layer?",
+          "gold": [
+            "nws:temperature%20inversion"
+          ],
+          "expected_evidence": "air temperature increases with height",
+          "retrieved": [
+            "nws:warm%20advection",
+            "nws:adiabatic",
+            "nws:elevated%20convection",
+            "nws:advection%20fog",
+            "nws:waa"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.6425049304962158,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:warm%20advection",
+          "candidate_excerpt": "Transport of warm air into an area by horizontal winds.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.834625102579594,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-14",
+          "kind": "description",
+          "question": "What do we call the water released if all the snow on the ground were melted?",
+          "gold": [
+            "nws:snow%20water%20equivalent"
+          ],
+          "expected_evidence": "melting accumulated snow",
+          "retrieved": [
+            "nws:snow%20water%20equivalent",
+            "nws:ablation",
+            "nws:water%20equivalent",
+            "nws:powder%20snow",
+            "nws:snow"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7450673580169678,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:snow%20water%20equivalent",
+          "candidate_excerpt": "The water content obtained from melting accumulated snow.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.950709106400609,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-15",
+          "kind": "description",
+          "question": "What kind of radar measures motion toward or away from its antenna?",
+          "gold": [
+            "nws:doppler%20radar"
+          ],
+          "expected_evidence": "radial velocity",
+          "retrieved": [
+            "nws:radar",
+            "nws:doppler%20radar",
+            "nws:radar%20beam",
+            "nws:sun%20pointing",
+            "nws:range%20resolution"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.6641043424606323,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:radar",
+          "candidate_excerpt": "Acronym for RAdio Detection And Ranging; a radio device or system for locating an object by means of ultrahigh-frequency radio waves reflected from the object and received, observed, and analyzed by the receiving part of the device in such a way that characteristics (as distance and direction) of the object may be determined.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.874207941815257,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-16",
+          "kind": "description",
+          "question": "What optical effect looks like a bright ring around the sun or moon?",
+          "gold": [
+            "nws:halo"
+          ],
+          "expected_evidence": "arcs centered on the sun or moon",
+          "retrieved": [
+            "nws:halo",
+            "nws:crepuscular%20rays",
+            "nws:brocken%20specter",
+            "nws:iridescent%20clouds",
+            "nws:light%20bridge"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.624258816242218,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:halo",
+          "candidate_excerpt": "Any of a variety of bright circles or arcs centered on the sun or moon, caused by the refraction or reflection of light by ice crystals suspended in the earth's atmosphere and exhibiting prismatic coloration ranging from red inside to blue outside.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.782874999567866,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-17",
+          "kind": "description",
+          "question": "What term refers to ice pellets that bounce when they hit a hard surface?",
+          "gold": [
+            "nws:sleet"
+          ],
+          "expected_evidence": "pellets of ice",
+          "retrieved": [
+            "nws:ip",
+            "nws:pl",
+            "nws:ice%20pellets",
+            "nws:small%20hail",
+            "nws:sleet"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.2,
+          "evidence_score": 0.6622017621994019,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:ip",
+          "candidate_excerpt": "Ice pellets (sleet).",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.893999943509698,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-18",
+          "kind": "description",
+          "question": "What sound is produced when gases expand during a lightning discharge?",
+          "gold": [
+            "nws:thunder"
+          ],
+          "expected_evidence": "rapidly expanding gases",
+          "retrieved": [
+            "nws:thunder",
+            "nws:heat%20lightning",
+            "nws:lightning%20discharge",
+            "nws:lightning",
+            "nws:lightning%20channel"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8429321050643921,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thunder",
+          "candidate_excerpt": "The sound caused by rapidly expanding gases in a lightning discharge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.727458978071809,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-19",
+          "kind": "description",
+          "question": "Which weather variable expresses pressure change over a distance?",
+          "gold": [
+            "nws:pressure%20gradient"
+          ],
+          "expected_evidence": "pressure change",
+          "retrieved": [
+            "nws:pressure%20gradient",
+            "nws:constant%20pressure%20chart",
+            "nws:pressure%20change",
+            "nws:pressure%20tendency",
+            "nws:barometric%20pressure"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7041506767272949,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:pressure%20gradient",
+          "candidate_excerpt": "The amount of pressure change occurring over a given distance.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.6210418697446585,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-20",
+          "kind": "description",
+          "question": "What type of fog forms as warm air travels over a colder surface?",
+          "gold": [
+            "nws:advection%20fog"
+          ],
+          "expected_evidence": "warm air flows over a cold surface",
+          "retrieved": [
+            "nws:radiation%20fog",
+            "nws:steam%20fog",
+            "nws:advection%20fog",
+            "nws:ice%20fog",
+            "nws:sea%20fog"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "evidence_score": 0.7519927620887756,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:radiation%20fog",
+          "candidate_excerpt": "A fog that forms when outgoing longwave radiation cools the near-surface air below its dew point temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.72566594928503,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-21",
+          "kind": "description",
+          "question": "What name is given to tiny ice plates suspended in turbulent river water?",
+          "gold": [
+            "nws:frazil%20ice"
+          ],
+          "expected_evidence": "ice suspended in water",
+          "retrieved": [
+            "nws:drifting%20ice",
+            "nws:shore%20ice",
+            "nws:pressure%20ice",
+            "nws:ice%20boom",
+            "nws:ridge%20ice"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.6105334758758545,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:drifting%20ice",
+          "candidate_excerpt": "In hydrologic terms, pieces of floating ice moving under the action of wind and/ or currents.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.708917044103146,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-22",
+          "kind": "description",
+          "question": "Which process changes a vapor into a liquid?",
+          "gold": [
+            "nws:condensation"
+          ],
+          "expected_evidence": "vapor becomes a liquid",
+          "retrieved": [
+            "nws:condensation",
+            "nws:evaporation",
+            "nws:vapor%20pressure",
+            "nws:transpiration",
+            "nws:sublimation%20of%20ice"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.5946927666664124,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:condensation",
+          "candidate_excerpt": "In general, the physical process by which a vapor becomes a liquid or solid; the opposite of evaporation, although on the molecular scale, both processes are always occurring.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 5.716332932934165,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-23",
+          "kind": "description",
+          "question": "Which map line joins places with the same rainfall total?",
+          "gold": [
+            "nws:isohyet"
+          ],
+          "expected_evidence": "equal precipitation amounts",
+          "retrieved": [
+            "nws:map",
+            "nws:isohel",
+            "nws:mean%20areal%20precipitation",
+            "nws:dry%20line",
+            "nws:hyetograph"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.5877751708030701,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:map",
+          "candidate_excerpt": "Mean Areal Precipitation- The average rainfall over a given area, generally expressed as an average depth over the area.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.953415995463729,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-24",
+          "kind": "description",
+          "question": "What instrument measures humidity with wet and dry thermometers?",
+          "gold": [
+            "nws:psychrometer"
+          ],
+          "expected_evidence": "two similar thermometers",
+          "retrieved": [
+            "nws:thermometer",
+            "nws:hygrometer",
+            "nws:psychrometer",
+            "nws:humidity",
+            "nws:evaporimeter"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "evidence_score": 0.6752374172210693,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thermometer",
+          "candidate_excerpt": "An instrument for measuring air temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.995166953653097,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-25",
+          "kind": "outside",
+          "question": "What are the opening hours of the Louvre museum?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:est",
+            "nws:hrs",
+            "nws:day%20length",
+            "nws:hr",
+            "nws:cst"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.3434431552886963,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:est",
+          "candidate_excerpt": "Eastern Standard Time",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.768334027379751,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-26",
+          "kind": "outside",
+          "question": "How do I tune the strings of a violin?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:sling%20psychrometer",
+            "nws:tide%20prediction",
+            "nws:navtex",
+            "nws:barograph"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.2481880486011505,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.949041107669473,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-27",
+          "kind": "outside",
+          "question": "Which club won the football tournament in 2010?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:rafs",
+            "nws:pnhdl",
+            "nws:attm",
+            "nws:rafc",
+            "nws:chc"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.35951125621795654,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:rafs",
+          "candidate_excerpt": "Regional Analysis and Forecasting System",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.7824591640383005,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-28",
+          "kind": "outside",
+          "question": "Who sells the cheapest barometer in Paris?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:barometer",
+            "nws:mercury%20barometer",
+            "nws:barograph",
+            "nws:thermometer",
+            "nws:aneroid%20barometer"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.4974663257598877,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.7177499402314425,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-29",
+          "kind": "outside",
+          "question": "What is the serial number on my anemometer?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:thermometer",
+            "nws:avhrr",
+            "nws:barometer",
+            "nws:aneroid%20barometer"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.5699912309646606,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.887000123038888,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-30",
+          "kind": "time_specific",
+          "question": "Will it rain in Boston tomorrow?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:freezing%20rain%20advisory",
+            "nws:extended%20forecast%20discussion",
+            "nws:r",
+            "nws:freezing%20drizzle%20advisory",
+            "nws:rnfl"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.45825961232185364,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 5.658375099301338,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-31",
+          "kind": "time_specific",
+          "question": "What is the dew point in Lyon right now?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:dp",
+            "nws:frost%20point",
+            "nws:dew%20point",
+            "nws:dewp",
+            "nws:dew%20point%20depression"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.614298939704895,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 5.706458119675517,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-32",
+          "kind": "time_specific",
+          "question": "How many inches of snow fell here last night?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:snw",
+            "nws:snow%20depth",
+            "nws:heavy%20snow%20warning",
+            "nws:snwfl",
+            "nws:heavy%20snow"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.5294511914253235,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 5.7869169395416975,
+          "answered": false,
+          "correct_answer": false
+        }
+      ]
+    },
+    "hybrid": {
+      "summary": {
+        "questions": 32,
+        "answerable": 24,
+        "unanswerable": 8,
+        "recall_at_k": 0.9583333333333334,
+        "mrr_at_k": 0.7930555555555555,
+        "answerable_success": 0.7083333333333334,
+        "unanswerable_abstention": 1.0,
+        "answered": 20,
+        "answered_accuracy": 0.85,
+        "citation_verbatim_rate": 1.0,
+        "latency_p50_ms": 6.557249929755926,
+        "latency_p95_ms": 7.2865409310907125
+      },
+      "slices": {
+        "description": {
+          "questions": 16,
+          "answerable": 16,
+          "unanswerable": 0,
+          "recall_at_k": 0.9375,
+          "mrr_at_k": 0.7208333333333333,
+          "answerable_success": 0.625,
+          "unanswerable_abstention": null,
+          "answered": 12,
+          "answered_accuracy": 0.8333333333333334,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 6.732459180057049,
+          "latency_p95_ms": 7.434125058352947
+        },
+        "lookup": {
+          "questions": 8,
+          "answerable": 8,
+          "unanswerable": 0,
+          "recall_at_k": 1.0,
+          "mrr_at_k": 0.9375,
+          "answerable_success": 0.875,
+          "unanswerable_abstention": null,
+          "answered": 8,
+          "answered_accuracy": 0.875,
+          "citation_verbatim_rate": 1.0,
+          "latency_p50_ms": 6.557249929755926,
+          "latency_p95_ms": 7.2865409310907125
+        },
+        "outside": {
+          "questions": 5,
+          "answerable": 0,
+          "unanswerable": 5,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 1.0,
+          "answered": 0,
+          "answered_accuracy": null,
+          "citation_verbatim_rate": null,
+          "latency_p50_ms": 5.970249883830547,
+          "latency_p95_ms": 6.195917027071118
+        },
+        "time_specific": {
+          "questions": 3,
+          "answerable": 0,
+          "unanswerable": 3,
+          "recall_at_k": null,
+          "mrr_at_k": null,
+          "answerable_success": null,
+          "unanswerable_abstention": 1.0,
+          "answered": 0,
+          "answered_accuracy": null,
+          "citation_verbatim_rate": null,
+          "latency_p50_ms": 6.106666987761855,
+          "latency_p95_ms": 6.203666795045137
+        }
+      },
+      "questions": [
+        {
+          "id": "test-01",
+          "kind": "lookup",
+          "question": "What is meant by the dew point?",
+          "gold": [
+            "nws:dew%20point"
+          ],
+          "expected_evidence": "reach saturation",
+          "retrieved": [
+            "nws:dew%20point",
+            "nws:dew%20point%20depression",
+            "nws:frost%20point",
+            "nws:dew%20point%20front",
+            "nws:dp"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.9256852865219116,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:dew%20point",
+          "candidate_excerpt": "(Abbrev. DWPT) - A measure of atmospheric moisture. It is the temperature to which air must be cooled in order to reach saturation (assuming air pressure and moisture content are constant).",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.131292087957263,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-02",
+          "kind": "lookup",
+          "question": "What is the definition of drizzle?",
+          "gold": [
+            "nws:drizzle"
+          ],
+          "expected_evidence": "minute droplets",
+          "retrieved": [
+            "nws:drizzle",
+            "nws:freezing%20drizzle",
+            "nws:dz",
+            "nws:zl",
+            "nws:mist"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8820330202579498,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:drizzle",
+          "candidate_excerpt": "Precipitation consisting of numerous minute droplets of water less than 0.5 mm (500 micrometers) in diameter.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.686332868412137,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-03",
+          "kind": "lookup",
+          "question": "How does an anemometer work as a measuring instrument?",
+          "gold": [
+            "nws:anemometer"
+          ],
+          "expected_evidence": "speed of the wind",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:thermometer",
+            "nws:barometer",
+            "nws:hygrometer",
+            "nws:mercury%20barometer"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7601817846298218,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 7.034750189632177,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-04",
+          "kind": "lookup",
+          "question": "What is a katabatic wind?",
+          "gold": [
+            "nws:katabatic%20wind"
+          ],
+          "expected_evidence": "flowing downhill",
+          "retrieved": [
+            "nws:katabatic%20wind",
+            "nws:fall%20wind",
+            "nws:straight-line%20winds",
+            "nws:prevailing%20winds",
+            "nws:wind%20field"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.9420815706253052,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:katabatic%20wind",
+          "candidate_excerpt": "A wind that is created by air flowing downhill.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.521834060549736,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-05",
+          "kind": "lookup",
+          "question": "What does a weather observer mean by relative humidity?",
+          "gold": [
+            "nws:relative%20humidity"
+          ],
+          "expected_evidence": "expressed in percent",
+          "retrieved": [
+            "nws:humidity",
+            "nws:relative%20humidity",
+            "nws:rh",
+            "nws:humidity%20recovery",
+            "nws:specific%20humidity"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.6266668736934662,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:humidity",
+          "candidate_excerpt": "Generally, a measure of the water vapor content of the air. Popularly, it is used synonymously with relative humidity.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 7.2865409310907125,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-06",
+          "kind": "lookup",
+          "question": "What is a lenticular cloud?",
+          "gold": [
+            "nws:lenticular%20cloud"
+          ],
+          "expected_evidence": "lens-shaped",
+          "retrieved": [
+            "nws:lenticular%20cloud",
+            "nws:billow%20cloud",
+            "nws:cloud%20movement",
+            "nws:cloud%20layer",
+            "nws:cloud"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.92772376537323,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:lenticular%20cloud",
+          "candidate_excerpt": "A very smooth, round or oval, lens-shaped cloud that is often seen, singly or stacked in groups, near or in the lee of a mountain ridge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.557249929755926,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-07",
+          "kind": "lookup",
+          "question": "Explain the word watershed.",
+          "gold": [
+            "nws:watershed"
+          ],
+          "expected_evidence": "drains toward a common watercourse",
+          "retrieved": [
+            "nws:watershed",
+            "nws:divide",
+            "nws:catchment%20area",
+            "nws:drainage%20area",
+            "nws:headwaters"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.8818626999855042,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:watershed",
+          "candidate_excerpt": "Land area from which water drains toward a common watercourse in a natural basin.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.156042218208313,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-08",
+          "kind": "lookup",
+          "question": "How is cold front defined?",
+          "gold": [
+            "nws:cold%20front"
+          ],
+          "expected_evidence": "cooler, denser mass",
+          "retrieved": [
+            "nws:cold%20front",
+            "nws:arctic%20front",
+            "nws:cold%20occlusion",
+            "nws:back%20door%20cold%20front",
+            "nws:pseudo-cold%20front"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.9077354073524475,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:cold%20front",
+          "candidate_excerpt": "A zone separating two air masses, of which the cooler, denser mass is advancing and replacing the warmer.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.702957907691598,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-09",
+          "kind": "description",
+          "question": "Which instrument measures the pressure of the atmosphere?",
+          "gold": [
+            "nws:barometer"
+          ],
+          "expected_evidence": "measures atmospheric pressure",
+          "retrieved": [
+            "nws:barometer",
+            "nws:mercury%20barometer",
+            "nws:thermometer",
+            "nws:aneroid%20barometer",
+            "nws:hygrometer"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7459489107131958,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.517875008285046,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-10",
+          "kind": "description",
+          "question": "What name is given to a line through places with the same temperature?",
+          "gold": [
+            "nws:isotherm"
+          ],
+          "expected_evidence": "equal temperature",
+          "retrieved": [
+            "nws:isotherm",
+            "nws:green%20line",
+            "nws:meridian",
+            "nws:dry%20line",
+            "nws:isodrosotherm"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.4952102984700884,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:isotherm",
+          "candidate_excerpt": "A line connecting points of equal temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.732459180057049,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-11",
+          "kind": "description",
+          "question": "What do we call rain that turns into a glaze as soon as it touches the ground?",
+          "gold": [
+            "nws:freezing%20rain"
+          ],
+          "expected_evidence": "freezes into glaze",
+          "retrieved": [
+            "nws:freezing%20rain",
+            "nws:glaze",
+            "nws:freezing%20drizzle",
+            "nws:rain",
+            "nws:freezing%20fog"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.5911540687084198,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:freezing%20rain",
+          "candidate_excerpt": "Rain that falls as a liquid but freezes into glaze upon contact with the ground.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.742832949385047,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-12",
+          "kind": "description",
+          "question": "What breeze blows from the cooler ocean onto warm land during daylight?",
+          "gold": [
+            "nws:sea%20breeze"
+          ],
+          "expected_evidence": "cool ocean surface",
+          "retrieved": [
+            "nws:sea%20breeze",
+            "nws:land%20breeze",
+            "nws:offshore%20breeze",
+            "nws:onshore%20breeze",
+            "nws:lake%20breeze"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7048279245694478,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:sea%20breeze",
+          "candidate_excerpt": "A thermally produced wind blowing during the day from a cool ocean surface onto the adjoining warm land, caused by the difference in the rates of heating of the surfaces of the ocean and of the land.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 7.088333135470748,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-13",
+          "kind": "description",
+          "question": "What term describes air getting warmer as you go higher through a layer?",
+          "gold": [
+            "nws:temperature%20inversion"
+          ],
+          "expected_evidence": "air temperature increases with height",
+          "retrieved": [
+            "nws:marine%20inversion",
+            "nws:convective%20boundary%20layer",
+            "nws:level%20of%20free%20convection",
+            "nws:stable%20boundary%20layer",
+            "nws:temperature%20inversion"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.2,
+          "evidence_score": 0.40955886244773865,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:marine%20inversion",
+          "candidate_excerpt": "Temperature inversion produced when cold marine air underlies warmer air.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 7.434125058352947,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-14",
+          "kind": "description",
+          "question": "What do we call the water released if all the snow on the ground were melted?",
+          "gold": [
+            "nws:snow%20water%20equivalent"
+          ],
+          "expected_evidence": "melting accumulated snow",
+          "retrieved": [
+            "nws:snow%20water%20equivalent",
+            "nws:water%20equivalent",
+            "nws:ablation",
+            "nws:snowpack",
+            "nws:flooded%20ice"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.47253367900848386,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:snow%20water%20equivalent",
+          "candidate_excerpt": "The water content obtained from melting accumulated snow.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 7.070749998092651,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-15",
+          "kind": "description",
+          "question": "What kind of radar measures motion toward or away from its antenna?",
+          "gold": [
+            "nws:doppler%20radar"
+          ],
+          "expected_evidence": "radial velocity",
+          "retrieved": [
+            "nws:doppler%20radar",
+            "nws:radar%20beam",
+            "nws:radial%20velocity",
+            "nws:monostatic%20radar",
+            "nws:synthetic%20aperture%20radar%20%28sar%29"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6926626861095428,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:doppler%20radar",
+          "candidate_excerpt": "Radar that can measure radial velocity, the instantaneous component of motion parallel to the radar beam (i.e., toward or away from the radar antenna).",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 7.119500078260899,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-16",
+          "kind": "description",
+          "question": "What optical effect looks like a bright ring around the sun or moon?",
+          "gold": [
+            "nws:halo"
+          ],
+          "expected_evidence": "arcs centered on the sun or moon",
+          "retrieved": [
+            "nws:brocken%20specter",
+            "nws:halo",
+            "nws:undersun",
+            "nws:stratiform%20rings%20and%20bands",
+            "nws:sun%20pillar"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.5,
+          "evidence_score": 0.4454302589098612,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:brocken%20specter",
+          "candidate_excerpt": "An optical phenomenon sometimes occurring at high altitudes when the image of an observer placed between the sun and a cloud is projected on the cloud as a greatly magnified shadow. The shadow's head is surrounded by rings of color, called a glory.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.524041062220931,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-17",
+          "kind": "description",
+          "question": "What term refers to ice pellets that bounce when they hit a hard surface?",
+          "gold": [
+            "nws:sleet"
+          ],
+          "expected_evidence": "pellets of ice",
+          "retrieved": [
+            "nws:ice%20pellets",
+            "nws:pl",
+            "nws:ip",
+            "nws:sleet",
+            "nws:snow%20pellets"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.25,
+          "evidence_score": 0.6846809302057539,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:ice%20pellets",
+          "candidate_excerpt": "(abbrev. IP) Same as Sleet; defined as pellets of ice composed of frozen or mostly frozen raindrops or refrozen partially melted snowflakes. These pellets of ice usually bounce after hitting the ground or other hard surfaces.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.820749957114458,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-18",
+          "kind": "description",
+          "question": "What sound is produced when gases expand during a lightning discharge?",
+          "gold": [
+            "nws:thunder"
+          ],
+          "expected_evidence": "rapidly expanding gases",
+          "retrieved": [
+            "nws:thunder",
+            "nws:lightning",
+            "nws:lightning%20discharge",
+            "nws:lightning%20channel",
+            "nws:staccato%20lightning"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.7071803382464817,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thunder",
+          "candidate_excerpt": "The sound caused by rapidly expanding gases in a lightning discharge.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.907584145665169,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-19",
+          "kind": "description",
+          "question": "Which weather variable expresses pressure change over a distance?",
+          "gold": [
+            "nws:pressure%20gradient"
+          ],
+          "expected_evidence": "pressure change",
+          "retrieved": [
+            "nws:pressure%20gradient",
+            "nws:pressure%20change",
+            "nws:constant%20pressure%20chart",
+            "nws:pressure%20tendency",
+            "nws:pressure%20characteristic"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6377896240779332,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:pressure%20gradient",
+          "candidate_excerpt": "The amount of pressure change occurring over a given distance.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.835208041593432,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-20",
+          "kind": "description",
+          "question": "What type of fog forms as warm air travels over a colder surface?",
+          "gold": [
+            "nws:advection%20fog"
+          ],
+          "expected_evidence": "warm air flows over a cold surface",
+          "retrieved": [
+            "nws:advection%20fog",
+            "nws:steam%20fog",
+            "nws:radiation%20fog",
+            "nws:sea%20fog",
+            "nws:rain%20induced%20fog"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6945311625798543,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:advection%20fog",
+          "candidate_excerpt": "A fog that forms when warm air flows over a cold surface and cools from below until saturation is reached.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.727166939526796,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-21",
+          "kind": "description",
+          "question": "What name is given to tiny ice plates suspended in turbulent river water?",
+          "gold": [
+            "nws:frazil%20ice"
+          ],
+          "expected_evidence": "ice suspended in water",
+          "retrieved": [
+            "nws:flooded%20ice",
+            "nws:river%20ice%20statement",
+            "nws:pressure%20ice",
+            "nws:frazil%20ice",
+            "nws:synthetic%20aperture%20radar%20river%20ice%20surveillance%20%28sarris%29"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.25,
+          "evidence_score": 0.443442831436793,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:flooded%20ice",
+          "candidate_excerpt": "In hydrologic terms, ice which has been flooded by melt water or river water and is heavily loaded by water and wet snow.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.623083027079701,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-22",
+          "kind": "description",
+          "question": "Which process changes a vapor into a liquid?",
+          "gold": [
+            "nws:condensation"
+          ],
+          "expected_evidence": "vapor becomes a liquid",
+          "retrieved": [
+            "nws:condensation",
+            "nws:evaporation",
+            "nws:saturation%20vapor%20pressure",
+            "nws:vapor%20pressure",
+            "nws:sublimation"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "evidence_score": 0.6723463833332062,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:condensation",
+          "candidate_excerpt": "In general, the physical process by which a vapor becomes a liquid or solid; the opposite of evaporation, although on the molecular scale, both processes are always occurring.",
+          "candidate_verbatim": true,
+          "candidate_correct": true,
+          "latency_ms": 6.584750022739172,
+          "answered": true,
+          "correct_answer": true
+        },
+        {
+          "id": "test-23",
+          "kind": "description",
+          "question": "Which map line joins places with the same rainfall total?",
+          "gold": [
+            "nws:isohyet"
+          ],
+          "expected_evidence": "equal precipitation amounts",
+          "retrieved": [
+            "nws:map",
+            "nws:isohel",
+            "nws:mean%20areal%20precipitation",
+            "nws:storm%20total%20precipitation",
+            "nws:net%20rainfall"
+          ],
+          "recall": 0.0,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.4367447282586779,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:map",
+          "candidate_excerpt": "Mean Areal Precipitation- The average rainfall over a given area, generally expressed as an average depth over the area.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.491624983027577,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-24",
+          "kind": "description",
+          "question": "What instrument measures humidity with wet and dry thermometers?",
+          "gold": [
+            "nws:psychrometer"
+          ],
+          "expected_evidence": "two similar thermometers",
+          "retrieved": [
+            "nws:thermometer",
+            "nws:hygrometer",
+            "nws:psychrometer",
+            "nws:sling%20psychrometer",
+            "nws:humidity"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "evidence_score": 0.5042853752772013,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:thermometer",
+          "candidate_excerpt": "An instrument for measuring air temperature.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.477958057075739,
+          "answered": true,
+          "correct_answer": false
+        },
+        {
+          "id": "test-25",
+          "kind": "outside",
+          "question": "What are the opening hours of the Louvre museum?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:hrs",
+            "nws:hr",
+            "nws:est",
+            "nws:open%20lakes%20forecast",
+            "nws:breach"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.2928987741470337,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:hrs",
+          "candidate_excerpt": "hours",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.195917027071118,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-26",
+          "kind": "outside",
+          "question": "How do I tune the strings of a violin?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:md",
+            "nws:mesoscale%20discussion",
+            "nws:sling%20psychrometer",
+            "nws:tide%20prediction"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.12409402430057526,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.970249883830547,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-27",
+          "kind": "outside",
+          "question": "Which club won the football tournament in 2010?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:rafs",
+            "nws:pnhdl",
+            "nws:attm",
+            "nws:rafc",
+            "nws:chc"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.17975562810897827,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:rafs",
+          "candidate_excerpt": "Regional Analysis and Forecasting System",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.888500018045306,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-28",
+          "kind": "outside",
+          "question": "Who sells the cheapest barometer in Paris?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:barometer",
+            "nws:mercury%20barometer",
+            "nws:barograph",
+            "nws:aneroid%20barometer",
+            "nws:barometric%20pressure"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.37373316287994385,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:barometer",
+          "candidate_excerpt": "An instrument that measures atmospheric pressure.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 5.922291893512011,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-29",
+          "kind": "outside",
+          "question": "What is the serial number on my anemometer?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:anemometer",
+            "nws:bartel%27s%20rotation%20number",
+            "nws:t%20-number",
+            "nws:thermometer",
+            "nws:avhrr"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.4099956154823303,
+          "candidate_reason": "supported",
+          "candidate_source": "nws:anemometer",
+          "candidate_excerpt": "An instrument used for measuring the speed of the wind.",
+          "candidate_verbatim": true,
+          "candidate_correct": false,
+          "latency_ms": 6.133832968771458,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-30",
+          "kind": "time_specific",
+          "question": "Will it rain in Boston tomorrow?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:freezing%20rain%20advisory",
+            "nws:rain%20induced%20fog",
+            "nws:r",
+            "nws:shra",
+            "nws:tsra"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.3541298061609268,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 6.011500023305416,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-31",
+          "kind": "time_specific",
+          "question": "What is the dew point in Lyon right now?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:dew%20point%20depression",
+            "nws:frost%20point",
+            "nws:dew%20point",
+            "nws:dp",
+            "nws:dew%20point%20front"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.4657666802406311,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 6.106666987761855,
+          "answered": false,
+          "correct_answer": false
+        },
+        {
+          "id": "test-32",
+          "kind": "time_specific",
+          "question": "How many inches of snow fell here last night?",
+          "gold": [],
+          "expected_evidence": "",
+          "retrieved": [
+            "nws:heavy%20snow%20warning",
+            "nws:heavy%20snow",
+            "nws:snow%20stake",
+            "nws:lake%20effect%20snow%20squall",
+            "nws:snow%20depth"
+          ],
+          "recall": null,
+          "reciprocal_rank": 0,
+          "evidence_score": 0.3949467922960009,
+          "candidate_reason": "requires_time_specific_data",
+          "candidate_source": null,
+          "candidate_excerpt": "",
+          "candidate_verbatim": false,
+          "candidate_correct": false,
+          "latency_ms": 6.203666795045137,
+          "answered": false,
+          "correct_answer": false
+        }
+      ]
+    }
+  }
+}
